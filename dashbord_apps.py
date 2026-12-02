@@ -1,14 +1,14 @@
 # from pathlib import Path
 # import pandas as pd
-#
+
 # # Chemin relatif sécurisé vers le fichier
 # data_path = Path("apps_(1).csv")
-#
+
 # # Chargement selon le format
 # df = pd.read_csv(data_path)          # Pour un fichier CSV
 # # df = pd.read_excel("data/dataset.xlsx") # Pour un fichier Excel (.xlsx)
 # # df = pd.read_json("data/dataset.json")  # Pour un fichier JSON
-#
+
 # print(df.head())
 # print(df.info())
 
